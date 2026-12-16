@@ -89,7 +89,6 @@ Manual UI workflows tested: register, login, logout, add, edit, delete, filter, 
 ![Login page](screenshots/login.png)
 ![Dashboard with chart, budget and expenses](screenshots/dashboard.png)
 ![Budget warning when over budget](screenshots/budget-warning.png)
-![Search, filters and pagination](screenshots/filters-pagination.png)
 ![Validation error](screenshots/validation-error.png)
 
 ## Known limitations
